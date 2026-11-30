@@ -42,9 +42,9 @@ Gradient Boosting captures non-linear effects, for example the different impact 
 
 The cleaned dataset was exported to CSV and used to build a Power BI dashboard. The `.pbix` file is not shared because it contains the raw data.
 
-![Power BI dashboard – overview](images/dashboard.png)
+![Power BI dashboard – overview](dashboard.png)
 
-![Power BI dashboard – top players](images/players.png)
+![Power BI dashboard – top players](players.png)
 
 ## How to run
 
